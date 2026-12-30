@@ -1,0 +1,4 @@
+interface:
+  display_name: "重庆理工大学文档写作"
+  short_description: "区分毕业设计、毕业论文与平时作业，规范写作、排版和文献引用"
+  default_prompt: "请用$cqut-writing-style确认文档用途，再按对应要求撰写或排版。"
